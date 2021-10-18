@@ -1,6 +1,6 @@
 # Backlinks Script
 
-This script enables bidirectional linking by generating a list of backlinks to the current note from all other notes in the collection.
+This script enables bidirectional linking by generating a list of backlinks to the current note from all other notes in the collection. The backlinks script requires the use of wiki-style link syntax and should be installed alongside the wiki-links script.
 
 By default, this list is generated only on first opening a given note, rather than every time the preview is rendered, since incoming links (i.e., in other notes) are not likely to change while the note is open. This improves efficiency considerably.
 
