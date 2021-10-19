@@ -6,3 +6,5 @@ Documentation for scripts in the [QOwnNotes scripts repository](https://github.c
 * [export-notes-as-website](export-notes-as-website)
 * [mermaid](mermaid)
 * [wiki-links](wiki-links)
+* [random-note](random-note)
+* [atx-headline](atx-headline)
